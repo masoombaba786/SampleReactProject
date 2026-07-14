@@ -17,7 +17,9 @@ function App() {
 function App1() {
 
   return (
-    <div><h1>Welcome to react projects App1</h1></div>
+    <div><h1>Welcome to react projects App1</h1>
+    <h2>Thanks for pusing the code to Github</h2>
+    </div>
   )
 }
 
